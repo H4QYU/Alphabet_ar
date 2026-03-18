@@ -1,0 +1,156 @@
+/* ----- ستايل الموقع الحالي ----- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(145deg, #1e1e2f, #2c2c54);
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 42px;
+  margin-bottom: 5px;
+}
+
+#subtitle {
+  font-size: 18px;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+/* البحث */
+.search-box input {
+  width: 60%;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+/* grid letters */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 15px;
+}
+
+/* letter card */
+.letter-card {
+  background: #3b3b6d;
+  padding: 25px;
+  font-size: 30px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.letter-card:hover {
+  background: #5f5fff;
+  transform: translateY(-5px) scale(1.1);
+}
+
+/* letter page */
+.letter-box h1 {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+.letter-box h2 {
+  font-size: 28px;
+  opacity: 0.8;
+  margin-bottom: 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.sound-card {
+  background: #ffffff;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  transition: transform 0.2s;
+}
+
+.sound-card:hover {
+  transform: translateY(-5px);
+}
+
+.form {
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.latin {
+  color: #555;
+  font-size: 18px;
+}
+
+.example {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* ----- شاشة البداية ----- */
+#splash-screen {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: linear-gradient(135deg,#6a11cb,#2575fc);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-align:center;
+  z-index:9999;
+  overflow: hidden;
+}
+
+/* شعار الموقع */
+#logo { 
+  width:150px; 
+  height:150px; 
+  animation: logoEntrance 1.2s ease forwards; 
+}
+
+/* نص المبدع */
+#creator-text { 
+  margin-top:20px; 
+  font-size:1.2rem; 
+  opacity:0; 
+  animation: textFade 1s ease forwards; 
+  animation-delay:1.2s; 
+}
+
+/* Animations */
+@keyframes logoEntrance {
+  0% { transform: scale(0) rotate(-180deg); opacity:0; }
+  60% { transform: scale(1.2) rotate(20deg); opacity:1; }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes textFade {
+  0% { opacity:0; transform: translateY(20px); }
+  100% { opacity:1; transform: translateY(0); }
+}

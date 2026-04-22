@@ -2,19 +2,6 @@ import { LETTERS } from "./data.js";
 import { UI } from "./ui.js";
 
 document.addEventListener("DOMContentLoaded", () => {
-  const splash = document.getElementById("splash-screen");
-  const container = document.querySelector(".container");
-
-  // إخفاء شاشة البداية بعد 3 ثوانٍ مع انتقال سلس
-  setTimeout(() => {
-    splash.style.opacity = 0;
-    splash.style.transition = "opacity 0.5s ease";
-    setTimeout(() => {
-      splash.style.display = "none";
-      container.style.display = "block";
-    }, 500);
-  }, 3000);
-
   // كود الصفحة الرئيسية
   if (document.getElementById("letters-container")) initHomePage();
   if (document.getElementById("letter")) initLetterPage();
